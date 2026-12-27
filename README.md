@@ -39,3 +39,8 @@ macOS can refuse a program access to the local network with `[Errno 65] No route
 ## Tested with
 
 A Bambu Lab X2D. Other models use the same ports, but only this one has been tried.
+
+## Related projects
+
+- [3d-card](https://github.com/drkostas/3d-card) turns 3D-printable parts into one printable card, like the sprue of a model kit.
+- [3d-base](https://github.com/drkostas/3d-base) draws pictures of 3D meshes without a display and checks exported STL files.
